@@ -1,0 +1,51 @@
+.hero {
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+.dark-mode {
+  background-color: #121212 !important;
+  color: #ffffff !important;
+}
+
+
+#products .card {
+  transition: transform 0.3s, box-shadow 0.3s;
+  border: none;
+  border-radius: 12px;
+}
+
+#products .card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+#products .card img {
+  border-radius: 12px 12px 0 0;
+  object-fit: cover;
+  height: 220px;
+}
+
+#products h2 {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.add-to-cart {
+  transition: background-color 0.3s;
+}
+
+.add-to-cart:hover {
+  background-color: #0a58ca;
+}
